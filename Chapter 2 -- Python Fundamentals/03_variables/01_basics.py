@@ -19,3 +19,4 @@ cgpa = 7.6      #float variable
 age = 20         # This is a valid variable name, because it starts with a letter.
 # a$$ge = 20     # This will raise a SyntaxError because variable names cannot contain special characters like $.
 _age = 20        # This is a valid variable name, because it starts with an underscore.
+
